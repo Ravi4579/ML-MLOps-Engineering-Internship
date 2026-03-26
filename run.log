@@ -1,0 +1,16 @@
+2026-03-25 05:44:23.611125 - INFO - Job started
+2026-03-25 05:44:23.611149 - INFO - Config loaded
+2026-03-25 05:44:23.611152 - INFO - Rows loaded: 10000
+2026-03-25 05:44:23.611154 - INFO - Processing rolling mean
+2026-03-25 05:44:23.611156 - INFO - Signal generation complete
+2026-03-25 05:44:23.611158 - INFO - Job finished successfully
+2026-03-25 11:20:51,564 - INFO - Job started
+2026-03-25 11:20:51,566 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-25 11:20:51,581 - INFO - Rows loaded: 10000
+2026-03-25 11:20:51,581 - INFO - Metrics: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.5032, 'latency_ms': 16, 'seed': 42, 'status': 'success'}
+2026-03-25 11:20:51,581 - INFO - Job finished successfully
+2026-03-25 11:23:18,305 - INFO - Job started
+2026-03-25 11:23:18,305 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-25 11:23:18,315 - INFO - Rows loaded: 10000
+2026-03-25 11:23:18,317 - INFO - Metrics: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.5032, 'latency_ms': 12, 'seed': 42, 'status': 'success'}
+2026-03-25 11:23:18,317 - INFO - Job finished successfully
